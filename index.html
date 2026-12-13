@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- <input id="taskInput" type="text">
+    <button id="addBtn">Добавить</button>
+    <ul id="taskList"></ul> -->
+    <div class="app">
+        <h1>Todo Manager</h1>
+        <div class="input-area">
+            <input id="taskInput">
+            <button id="addBtn">Добавить</button>
+        </div>
+        <!-- Кнопки фильтрации -->
+        <div class="filters">
+            <button id="filterAll">Все</button>
+            <button id="filterActive">Активные</button>
+            <button id="filterCompleted">Выполненные</button>
+        </div>
+        <div class="sortControls">
+            <button id="sortDefault">По умолчанию</button>
+            <button id="sortAsc">По возрастанию</button>
+            <button id="sortDesc">По убыванию</button>
+        </div>
+        <input type="text" id="searchInput" placeholder="Поиск задач...">
+
+
+        <ul id="taskList"></ul>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
